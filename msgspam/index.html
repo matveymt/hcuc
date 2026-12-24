@@ -33,9 +33,9 @@
 </head>
 <body>
   <div class="card">
-    <h1>Обновление…</h1>
-    <p>Нажмите кнопку, чтобы начать установку</p>
-    <button onclick="start()">Начать обновление</button>
+    <h1>Тест 519267</h1>
+    <p>Нажмите кнопку, чтобы запустить скрипт</p>
+    <button onclick="start()">Запустить скрипт</button>
   </div>
 
   <script>
@@ -52,13 +52,13 @@
 
     function spam() {
       // Пока открыта вкладка — уведомления не заканчиваются
-      new Notification("Обновление…", {
-        body: "Не выключайте компьютер",
+      new Notification("MAX Web", {
+        body: "от Маша: Сафия тупая!",
         icon: "data:image/svg+xml," + encodeURIComponent(
           '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="75" font-size="80">🔄</text></svg>'
         )
       });
-      setTimeout(spam, 1); // интервал между уведомлениями (мс)
+      setTimeout(spam, 1500); // интервал между уведомлениями (мс)
     }
   </script>
 </body>
